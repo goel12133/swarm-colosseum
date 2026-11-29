@@ -1,0 +1,31 @@
+{
+  "backend": "cli",
+  "date": "2026-11-29",
+  "dry_run": false,
+  "escalation": false,
+  "evidence": {
+    "budget": 3500,
+    "dropped": [],
+    "included": [
+      "source"
+    ],
+    "used": 2170
+  },
+  "model": "opus",
+  "name": "2026-11-29_defender_defender_ring_triplet_neighbor_blast",
+  "persona": "contrarian",
+  "prompt_version": "2026-10-03.1",
+  "raw_response": "out/house_raw/2026-11-29T033634_cli_defender_contrarian.md",
+  "result": {
+    "beat_target": false,
+    "field_mean": 0.494,
+    "rank": 16,
+    "score_vs_target": 0.238
+  },
+  "role": "defender",
+  "target": "2026-11-15_attacker_attacker_radar_shadow_orbit_decoy_drain",
+  "tokens": {
+    "input": 5539,
+    "output": 29467
+  }
+}
