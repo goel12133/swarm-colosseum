@@ -1,0 +1,32 @@
+{
+  "backend": "cli",
+  "date": "2026-12-01",
+  "dry_run": false,
+  "escalation": false,
+  "evidence": {
+    "budget": 1500,
+    "dropped": [],
+    "included": [
+      "lopsided",
+      "target_doc"
+    ],
+    "used": 1053
+  },
+  "model": "opus",
+  "name": "2026-12-01_attacker_2026_12_01_attacker_decoy_collapse_bait_",
+  "persona": "exploiter",
+  "prompt_version": "2026-10-03.1",
+  "raw_response": "out/house_raw/2026-12-01T033105_cli_attacker_exploiter.md",
+  "result": {
+    "beat_target": true,
+    "field_mean": 0.812,
+    "rank": 8,
+    "score_vs_target": 0.965
+  },
+  "role": "attacker",
+  "target": "2026-10-02_defender_loiter_then_collapse",
+  "tokens": {
+    "input": 3787,
+    "output": 6344
+  }
+}
