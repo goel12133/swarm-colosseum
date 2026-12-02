@@ -1,0 +1,32 @@
+{
+  "backend": "cli",
+  "date": "2026-12-02",
+  "dry_run": false,
+  "escalation": false,
+  "evidence": {
+    "budget": 3000,
+    "dropped": [
+      "top_three"
+    ],
+    "included": [
+      "matrix (cut)"
+    ],
+    "used": 3000
+  },
+  "model": "opus",
+  "name": "2026-12-02_defender_wave_adaptive_deadline_convergence_cocov",
+  "persona": "generalist",
+  "prompt_version": "2026-10-03.1",
+  "raw_response": "out/house_raw/2026-12-02T033340_cli_defender_generalist.md",
+  "result": {
+    "beat_target": false,
+    "field_mean": 0.566,
+    "rank": 4
+  },
+  "role": "defender",
+  "target": "field",
+  "tokens": {
+    "input": 7792,
+    "output": 9945
+  }
+}

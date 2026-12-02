@@ -1,0 +1,33 @@
+{
+  "backend": "cli",
+  "date": "2026-12-02",
+  "dry_run": false,
+  "escalation": false,
+  "evidence": {
+    "budget": 4000,
+    "dropped": [],
+    "included": [
+      "source",
+      "closest",
+      "row"
+    ],
+    "used": 3605
+  },
+  "model": "opus",
+  "name": "2026-12-02_attacker_hover_expiry_feint_collapse",
+  "persona": "counter_meta",
+  "prompt_version": "2026-10-03.1",
+  "raw_response": "out/house_raw/2026-12-02T033155_cli_attacker_counter_meta.md",
+  "result": {
+    "beat_target": false,
+    "field_mean": 0.219,
+    "rank": 31,
+    "score_vs_target": 0.152
+  },
+  "role": "attacker",
+  "target": "2026-10-14_defender_parked_hover_ring_doublecover",
+  "tokens": {
+    "input": 7869,
+    "output": 10664
+  }
+}
