@@ -1,283 +1,283 @@
 {
   "attackers": [
     {
-      "elo": 1333.1,
-      "matches": 720,
-      "mean_cer": 0.5746,
-      "mean_score": 0.8518,
+      "elo": 1302.8,
+      "matches": 740,
+      "mean_cer": 0.5735,
+      "mean_score": 0.8521,
       "name": "2026-11-12_attacker_veiled_full_ring_blastproof_split",
       "role": "attacker",
-      "win_rate": 0.9778
+      "win_rate": 0.9784
     },
     {
-      "elo": 1291.6,
-      "matches": 720,
-      "mean_cer": 0.4315,
-      "mean_score": 0.844,
-      "name": "2026-11-27_attacker_attacker_dark_orbit_magazine_burn",
-      "role": "attacker",
-      "win_rate": 0.8778
-    },
-    {
-      "elo": 1284.1,
-      "matches": 720,
-      "mean_cer": 0.4231,
-      "mean_score": 0.8502,
+      "elo": 1299.3,
+      "matches": 740,
+      "mean_cer": 0.4176,
+      "mean_score": 0.8523,
       "name": "2026-11-15_attacker_attacker_radar_shadow_orbit_decoy_drain",
       "role": "attacker",
-      "win_rate": 0.8931
+      "win_rate": 0.8959
     },
     {
-      "elo": 1272.9,
-      "matches": 720,
-      "mean_cer": 0.4562,
-      "mean_score": 0.8126,
-      "name": "2026-12-01_attacker_2026_12_01_attacker_decoy_collapse_bait_",
+      "elo": 1294.2,
+      "matches": 740,
+      "mean_cer": 0.4257,
+      "mean_score": 0.8463,
+      "name": "2026-11-27_attacker_attacker_dark_orbit_magazine_burn",
       "role": "attacker",
-      "win_rate": 0.7944
+      "win_rate": 0.8811
     },
     {
-      "elo": 1268.5,
-      "matches": 720,
-      "mean_cer": 0.6052,
-      "mean_score": 0.7849,
-      "name": "2026-09-29_attacker_synchronized_ring",
-      "role": "attacker",
-      "win_rate": 0.8417
-    },
-    {
-      "elo": 1265.4,
-      "matches": 720,
-      "mean_cer": 0.4222,
-      "mean_score": 0.8411,
+      "elo": 1288.1,
+      "matches": 740,
+      "mean_cer": 0.4171,
+      "mean_score": 0.8434,
       "name": "2026-10-23_attacker_bait_count_then_clear_sky_wave",
       "role": "attacker",
-      "win_rate": 0.875
+      "win_rate": 0.8784
     },
     {
-      "elo": 1254.3,
-      "matches": 720,
-      "mean_cer": 0.5455,
-      "mean_score": 0.7663,
+      "elo": 1284.8,
+      "matches": 740,
+      "mean_cer": 0.4496,
+      "mean_score": 0.8158,
+      "name": "2026-12-01_attacker_2026_12_01_attacker_decoy_collapse_bait_",
+      "role": "attacker",
+      "win_rate": 0.8
+    },
+    {
+      "elo": 1276.9,
+      "matches": 740,
+      "mean_cer": 0.6037,
+      "mean_score": 0.7869,
+      "name": "2026-09-29_attacker_synchronized_ring",
+      "role": "attacker",
+      "win_rate": 0.8459
+    },
+    {
+      "elo": 1273.1,
+      "matches": 740,
+      "mean_cer": 0.5428,
+      "mean_score": 0.7693,
       "name": "2026-09-30_attacker_phase_locked_ring",
       "role": "attacker",
-      "win_rate": 0.7944
+      "win_rate": 0.8
     },
     {
-      "elo": 1241.9,
-      "matches": 720,
-      "mean_cer": 0.5423,
-      "mean_score": 0.7563,
-      "name": "2026-10-17_attacker_hidden_orbit_screen_then_interleaved_dro",
-      "role": "attacker",
-      "win_rate": 0.7403
-    },
-    {
-      "elo": 1239.4,
-      "matches": 720,
-      "mean_cer": 0.5482,
-      "mean_score": 0.7945,
-      "name": "2026-11-05_attacker_hidden_orbit_tri_shell_decoy_lure",
-      "role": "attacker",
-      "win_rate": 0.825
-    },
-    {
-      "elo": 1206.8,
-      "matches": 720,
-      "mean_cer": 0.4203,
-      "mean_score": 0.8171,
+      "elo": 1231.1,
+      "matches": 740,
+      "mean_cer": 0.4144,
+      "mean_score": 0.8203,
       "name": "2026-11-24_attacker_single_cohort_full_magazine_soak_then_or",
       "role": "attacker",
-      "win_rate": 0.8222
+      "win_rate": 0.827
     },
     {
-      "elo": 1177.1,
-      "matches": 720,
-      "mean_cer": 0.5815,
-      "mean_score": 0.7897,
+      "elo": 1223.6,
+      "matches": 740,
+      "mean_cer": 0.5796,
+      "mean_score": 0.7917,
       "name": "2026-10-11_attacker_blast_proof_depth_interleave",
       "role": "attacker",
-      "win_rate": 0.8528
+      "win_rate": 0.8568
     },
     {
-      "elo": 1126.7,
-      "matches": 720,
-      "mean_cer": 0.6279,
-      "mean_score": 0.7182,
+      "elo": 1192.3,
+      "matches": 740,
+      "mean_cer": 0.5481,
+      "mean_score": 0.7933,
+      "name": "2026-11-05_attacker_hidden_orbit_tri_shell_decoy_lure",
+      "role": "attacker",
+      "win_rate": 0.8216
+    },
+    {
+      "elo": 1183.2,
+      "matches": 740,
+      "mean_cer": 0.5421,
+      "mean_score": 0.7553,
+      "name": "2026-10-17_attacker_hidden_orbit_screen_then_interleaved_dro",
+      "role": "attacker",
+      "win_rate": 0.7392
+    },
+    {
+      "elo": 1178.4,
+      "matches": 740,
+      "mean_cer": 0.6262,
+      "mean_score": 0.7209,
       "name": "2026-10-04_attacker_interleaved_shell_ring",
       "role": "attacker",
-      "win_rate": 0.6972
+      "win_rate": 0.7027
     },
     {
-      "elo": 1095.9,
-      "matches": 720,
-      "mean_cer": 0.6056,
-      "mean_score": 0.7387,
-      "name": "2026-11-22_attacker_magazine_lifetime_bleed_feint_ring",
-      "role": "attacker",
-      "win_rate": 0.7319
-    },
-    {
-      "elo": 1068.7,
-      "matches": 720,
-      "mean_cer": 0.7224,
-      "mean_score": 0.5084,
-      "name": "2026-10-08_attacker_staggered_trishell_blast_denial",
-      "role": "attacker",
-      "win_rate": 0.2792
-    },
-    {
-      "elo": 1003.5,
-      "matches": 720,
-      "mean_cer": 0.6434,
-      "mean_score": 0.4641,
+      "elo": 1122.4,
+      "matches": 740,
+      "mean_cer": 0.6326,
+      "mean_score": 0.4765,
       "name": "2026-10-15_attacker_2026_10_15_attacker_dark_ring_release",
       "role": "attacker",
-      "win_rate": 0.3361
+      "win_rate": 0.3541
     },
     {
-      "elo": 967.9,
-      "matches": 720,
-      "mean_cer": 0.8723,
-      "mean_score": 0.3515,
+      "elo": 1092.7,
+      "matches": 740,
+      "mean_cer": 0.6057,
+      "mean_score": 0.7379,
+      "name": "2026-11-22_attacker_magazine_lifetime_bleed_feint_ring",
+      "role": "attacker",
+      "win_rate": 0.7297
+    },
+    {
+      "elo": 1084.1,
+      "matches": 740,
+      "mean_cer": 0.857,
+      "mean_score": 0.3666,
       "name": "2026-11-23_attacker_decoy_ring_magazine_drain_then_hidden_or",
       "role": "attacker",
-      "win_rate": 0.1958
+      "win_rate": 0.2176
     },
     {
-      "elo": 953.9,
-      "matches": 720,
-      "mean_cer": 0.4766,
-      "mean_score": 0.6703,
+      "elo": 1067.7,
+      "matches": 740,
+      "mean_cer": 0.4737,
+      "mean_score": 0.6763,
       "name": "2026-11-06_attacker_unknown_ballast_scarcity_squeeze",
       "role": "attacker",
-      "win_rate": 0.5972
+      "win_rate": 0.6081
     },
     {
-      "elo": 946.7,
-      "matches": 720,
-      "mean_cer": 0.7374,
-      "mean_score": 0.4456,
-      "name": "2026-10-03_attacker_depth_shell_saturation",
+      "elo": 1035.1,
+      "matches": 740,
+      "mean_cer": 0.7207,
+      "mean_score": 0.5088,
+      "name": "2026-10-08_attacker_staggered_trishell_blast_denial",
       "role": "attacker",
-      "win_rate": 0.2431
+      "win_rate": 0.2797
     },
     {
-      "elo": 928.0,
-      "matches": 720,
-      "mean_cer": 0.632,
-      "mean_score": 0.4182,
-      "name": "2026-11-13_attacker_outside_radar_dual_shell_simultaneous_re",
-      "role": "attacker",
-      "win_rate": 0.1375
-    },
-    {
-      "elo": 923.6,
-      "matches": 720,
-      "mean_cer": 0.71,
-      "mean_score": 0.4096,
-      "name": "2026-10-13_attacker_column_free_tiered_ring_dive",
-      "role": "attacker",
-      "win_rate": 0.1708
-    },
-    {
-      "elo": 912.0,
-      "matches": 720,
-      "mean_cer": 0.8146,
-      "mean_score": 0.3257,
+      "elo": 958.7,
+      "matches": 740,
+      "mean_cer": 0.8095,
+      "mean_score": 0.3338,
       "name": "2026-11-03_attacker_attacker_orbit_stall_decoy_ring_then_str",
       "role": "attacker",
-      "win_rate": 0.1417
+      "win_rate": 0.1541
     },
     {
-      "elo": 883.0,
-      "matches": 720,
-      "mean_cer": 0.6246,
-      "mean_score": 0.3319,
-      "name": "2026-10-10_attacker_shadow_pair_ring",
+      "elo": 947.5,
+      "matches": 740,
+      "mean_cer": 0.7083,
+      "mean_score": 0.411,
+      "name": "2026-10-13_attacker_column_free_tiered_ring_dive",
       "role": "attacker",
-      "win_rate": 0.0681
+      "win_rate": 0.173
     },
     {
-      "elo": 879.0,
-      "matches": 720,
-      "mean_cer": 0.7052,
-      "mean_score": 0.385,
+      "elo": 909.3,
+      "matches": 740,
+      "mean_cer": 0.7041,
+      "mean_score": 0.3854,
       "name": "multi_axis",
       "role": "attacker",
-      "win_rate": 0.1222
+      "win_rate": 0.1216
     },
     {
-      "elo": 846.4,
-      "matches": 720,
-      "mean_cer": 0.6166,
-      "mean_score": 0.3362,
+      "elo": 884.2,
+      "matches": 740,
+      "mean_cer": 0.7371,
+      "mean_score": 0.4407,
+      "name": "2026-10-03_attacker_depth_shell_saturation",
+      "role": "attacker",
+      "win_rate": 0.2365
+    },
+    {
+      "elo": 866.3,
+      "matches": 740,
+      "mean_cer": 0.6243,
+      "mean_score": 0.3313,
+      "name": "2026-10-10_attacker_shadow_pair_ring",
+      "role": "attacker",
+      "win_rate": 0.0676
+    },
+    {
+      "elo": 861.8,
+      "matches": 740,
+      "mean_cer": 0.6307,
+      "mean_score": 0.4162,
+      "name": "2026-11-13_attacker_outside_radar_dual_shell_simultaneous_re",
+      "role": "attacker",
+      "win_rate": 0.1338
+    },
+    {
+      "elo": 842.7,
+      "matches": 740,
+      "mean_cer": 0.6154,
+      "mean_score": 0.3356,
       "name": "trickle",
       "role": "attacker",
-      "win_rate": 0.0778
+      "win_rate": 0.0757
     },
     {
-      "elo": 838.2,
-      "matches": 720,
-      "mean_cer": 0.5786,
-      "mean_score": 0.3197,
+      "elo": 830.0,
+      "matches": 740,
+      "mean_cer": 0.5776,
+      "mean_score": 0.3186,
       "name": "2026-09-28_attacker_staggered_screen_trickle",
       "role": "attacker",
-      "win_rate": 0.0819
+      "win_rate": 0.0797
     },
     {
-      "elo": 806.4,
-      "matches": 720,
-      "mean_cer": 0.8522,
-      "mean_score": 0.2408,
+      "elo": 810.2,
+      "matches": 740,
+      "mean_cer": 0.8491,
+      "mean_score": 0.2416,
       "name": "decoy_screen",
       "role": "attacker",
-      "win_rate": 0.0319
+      "win_rate": 0.0324
     },
     {
-      "elo": 796.4,
-      "matches": 720,
-      "mean_cer": 0.9493,
-      "mean_score": 0.2331,
-      "name": "2026-11-30_attacker_tidal_feint_magazine_expiry",
-      "role": "attacker",
-      "win_rate": 0.0278
-    },
-    {
-      "elo": 793.7,
-      "matches": 720,
-      "mean_cer": 0.8491,
-      "mean_score": 0.2683,
+      "elo": 801.2,
+      "matches": 740,
+      "mean_cer": 0.846,
+      "mean_score": 0.2681,
       "name": "flanker",
       "role": "attacker",
-      "win_rate": 0.05
+      "win_rate": 0.0486
     },
     {
-      "elo": 793.3,
-      "matches": 720,
-      "mean_cer": 1.1019,
-      "mean_score": 0.2158,
-      "name": "2026-11-21_attacker_orbit_hold_picket_drain_ring",
-      "role": "attacker",
-      "win_rate": 0.0167
-    },
-    {
-      "elo": 774.7,
-      "matches": 720,
-      "mean_cer": 1.0169,
-      "mean_score": 0.2187,
+      "elo": 771.5,
+      "matches": 740,
+      "mean_cer": 1.0097,
+      "mean_score": 0.219,
       "name": "rush",
       "role": "attacker",
-      "win_rate": 0.0167
+      "win_rate": 0.0162
     },
     {
-      "elo": 771.2,
-      "matches": 720,
-      "mean_cer": 1.0332,
-      "mean_score": 0.2192,
+      "elo": 756.6,
+      "matches": 740,
+      "mean_cer": 1.0939,
+      "mean_score": 0.2159,
+      "name": "2026-11-21_attacker_orbit_hold_picket_drain_ring",
+      "role": "attacker",
+      "win_rate": 0.0162
+    },
+    {
+      "elo": 739.2,
+      "matches": 740,
+      "mean_cer": 0.9439,
+      "mean_score": 0.233,
+      "name": "2026-11-30_attacker_tidal_feint_magazine_expiry",
+      "role": "attacker",
+      "win_rate": 0.027
+    },
+    {
+      "elo": 732.8,
+      "matches": 740,
+      "mean_cer": 1.0259,
+      "mean_score": 0.2194,
       "name": "2026-12-02_attacker_hover_expiry_feint_collapse",
       "role": "attacker",
-      "win_rate": 0.0181
+      "win_rate": 0.0176
     }
   ],
   "defenders": [
@@ -849,6 +849,15 @@
       "win_rate": 0.5
     },
     {
+      "elo": 903.6,
+      "matches": 310,
+      "mean_cer": 0.5277,
+      "mean_score": 0.3993,
+      "name": "2026-12-03_defender_screen_skip_reusable_seeker_pool",
+      "role": "defender",
+      "win_rate": 0.4903
+    },
+    {
       "elo": 903.2,
       "matches": 310,
       "mean_cer": 0.5401,
@@ -856,6 +865,15 @@
       "name": "2026-10-19_defender_arrival_cohort_fingerprint_edge_strike",
       "role": "defender",
       "win_rate": 0.5226
+    },
+    {
+      "elo": 899.0,
+      "matches": 310,
+      "mean_cer": 0.535,
+      "mean_score": 0.3888,
+      "name": "2026-12-03_defender_birth_cohort_screen_writeoff_reserve_ref",
+      "role": "defender",
+      "win_rate": 0.4581
     },
     {
       "elo": 897.4,
@@ -930,7 +948,7 @@
       "win_rate": 0.2677
     }
   ],
-  "matches": 22320,
+  "matches": 22940,
   "rules": {
     "asset_hp": 30,
     "asset_radius": 25.0,
