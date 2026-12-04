@@ -1,0 +1,33 @@
+{
+  "backend": "cli",
+  "date": "2026-12-04",
+  "dry_run": false,
+  "escalation": true,
+  "evidence": {
+    "budget": 4000,
+    "dropped": [],
+    "included": [
+      "source",
+      "closest",
+      "row"
+    ],
+    "used": 3136
+  },
+  "model": "opus",
+  "name": "2026-12-04_defender_eta_balanced_leaker_split_gun_funnel",
+  "persona": "counter_meta",
+  "prompt_version": "2026-10-03.1",
+  "raw_response": "out/house_raw/2026-12-04T033535_cli_defender_counter_meta.md",
+  "result": {
+    "beat_target": false,
+    "field_mean": 0.395,
+    "rank": 57,
+    "score_vs_target": 0.322
+  },
+  "role": "defender",
+  "target": "2026-10-17_attacker_hidden_orbit_screen_then_interleaved_dro",
+  "tokens": {
+    "input": 7700,
+    "output": 30748
+  }
+}
