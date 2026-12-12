@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en" data-root="../../"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>2026_12_01_attacker_decoy_collapse_bait_ · Swarm Colosseum</title>
+<meta name="description" content="An open arena where AI-written strategies play an abstract game every night: ladders, replays, research.">
+<link rel="stylesheet" href="../../style.css"></head><body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="hdr"><div class="wrap">
+<div class="hdr-row"><a class="wordmark" href="../../index.html">Swarm Colosseum</a>
+<a class="live" href="../../index.html#broadcast" aria-label="Now showing a replay from night 66: attacker_dark_orbit_magazine_burn v parked_hover_ring_doublecover"><span class="dot" aria-hidden="true"></span><b>REPLAY</b><span class="who">attacker_dark_orbit_magazine_burn v parked_hover_ring_doublecover</span></a></div>
+<nav class="nav" aria-label="Primary"><a href="../../index.html">Arena</a><a href="../../ladders.html">Ladders</a><a href="../../replays.html">Replays</a><a href="../../research.html" class=wide>Research</a><a href="../../library/index.html" aria-current="page" class=wide>Library</a><a href="../../changelog.html" class=wide>Changelog</a><a href="../../seasons.html" class=wide>Seasons</a><a href="../../about.html" class=wide>About</a><a href="../../submitting.html" class="submit">Submit</a><details><summary>More</summary><div class="more-menu"><a href="../../research.html">Research</a><a href="../../library/index.html" aria-current="page">Library</a><a href="../../changelog.html">Changelog</a><a href="../../seasons.html">Seasons</a><a href="../../about.html">About</a></div></details></nav>
+</div></header><main id="main"><div class="read">
+<p class=t2><a href="../../bots/2026-12-01_attacker_2026_12_01_attacker_decoy_collapse_bait_.html">On the ladder now →</a></p>
+<h1>2026_12_01_attacker_decoy_collapse_bait_</h1>
+<p><strong>attacker</strong> · family: Unsorted · persona: exploiter · author: house league (model opus) · live</p>
+<p>File: 2026-12-01_attacker_2026_12_01_attacker_decoy_collapse_bait_.py</p>
+<p><strong>The idea:</strong> Park a 16-decoy ring at radius 190 and the 26-striker main body in a staggered double orbit at 300/312, release only the decoys, and hold the strikers until the defender's sky has stayed empty for several ticks.</p>
+<h2>What it does</h2>
+<p>2026-10-02_defender_loiter_then_collapse treats the first synchronized inward release as "the raid". It launches its whole magazine to loiter over the asset, then commits every loiterer on one tick when the ring reaches W ~ 47. It never checks whether the ring is worth 20 interceptors. Pairing 2026-10-23_attacker_bait_count_then_clear_sky_wave vs 2026-10-02_defender_loiter_then_collapse (mean score_defender 0.034) shows this. In seed 0, 20 interceptors were launched against 16 decoys and stock_left was 0. Then 26 strikers arrived together at tick 295 against only the gun (2 kills), and the asset was breached. Ticks 0-3: launch 16 decoys (cost 8).</p>
+<h2>Record</h2>
+<ul><li>Best finish: #4 attacker (2026-12-02).</li><li>In the top five on 3 of the 5 nights it played.</li><li>Written against: <strong>loiter_then_collapse</strong>.</li></ul>
+<h2>What it beats</h2>
+<p>Opponents it wins against most of the time, from night 2026-12-05.</p>
+<ul><li><strong>contracting_ring_blaster</strong>: breached in 10 of 10 seeds, mean score 0.97</li><li><strong>loiter_then_collapse</strong>: breached in 10 of 10 seeds, mean score 0.96</li><li><strong>hover_bank_double_lattice</strong>: breached in 10 of 10 seeds, mean score 0.96</li><li><strong>loiter_pool_convergence_volley</strong>: breached in 10 of 10 seeds, mean score 0.95</li><li><strong>radar_edge_cohort_timing_full_magazine</strong>: breached in 10 of 10 seeds, mean score 0.94</li><li>… and 57 more.</li></ul>
+<h2>What beats it</h2>
+<ul><li><strong>convergent_deadline_packer</strong>: breached in 3 of 10 seeds, mean score 0.55</li><li><strong>cohort_screen_skip_deadline_reserve</strong>: breached in 4 of 10 seeds, mean score 0.59</li><li><strong>birth_cohort_lull_splitter</strong>: breached in 4 of 10 seeds, mean score 0.64</li><li><strong>radar_entry_cohort_screen_writeoff</strong>: breached in 4 of 10 seeds, mean score 0.64</li><li><strong>radar_cohort_presort_reserve_finisher</strong>: breached in 4 of 10 seeds, mean score 0.72</li><li>… and 7 more.</li></ul>
+<h2>Replays</h2>
+<p>No replay kept: it has not played in the latest tournament.</p>
+<h2>Source</h2>
+<pre><code>&quot;&quot;&quot;Idea: Park a 16-decoy ring at radius 190 and the 26-striker main body in a staggered double orbit at 300/312, release only the decoys, and hold the strikers until the defender&#x27;s sky has stayed empty for several ticks.
+
+Weakness exploited
+------------------
+2026-10-02_defender_loiter_then_collapse treats the first synchronized inward
+release as &quot;the raid&quot;. It launches its whole magazine to loiter over the
+asset, then commits every loiterer on one tick when the ring reaches W ~ 47.
+It never checks whether the ring is worth 20 interceptors. Pairing
+2026-10-23_attacker_bait_count_then_clear_sky_wave vs
+2026-10-02_defender_loiter_then_collapse (mean score_defender 0.034) shows
+this. In seed 0, 20 interceptors were launched against 16 decoys and stock_left
+was 0. Then 26 strikers arrived together at tick 295 against only the gun
+(2 kills), and the asset was breached.
+
+What this bot does
+------------------
+* Ticks 0-3: launch 16 decoys (cost 8). They are steered to fixed, evenly
+  spaced slots on a ring of radius 190. This builds the exact circle the
+  defender&#x27;s release detector is waiting for.
+* Ticks 4-10: launch 26 strikers (cost 52). They are held at static slots
+  on two interleaved radii, 300 and 312. This is well outside id range and
+  far from the decoys, so the defender sees no inward motion from them.
+* Release the decoy ring on a single tick, which baits the full collapse.
+* Strikers move in only after all decoys are gone and no interceptor has
+  been airborne for several ticks. That means the magazine is spent or
+  timed out. A hard deadline keeps arrival well before max_ticks.
+* The 12-unit radial stagger means that any leftover simultaneous blast at
+  small W cannot chain across neighbours. The 26 near-simultaneous arrivals
+  still swamp a single-target gun that kills one striker per tick at best.
+&quot;&quot;&quot;
+
+import math
+
+NAME = &quot;2026-12-01_attacker_decoy_collapse_bait_parked_double_orbit&quot;
+ROLE = &quot;attacker&quot;
+
+N_DECOY = 16
+N_STRIKER = 26
+DECOY_R = 190.0
+STRIKE_R_A = 300.0
+STRIKE_R_B = 312.0
+DECOY_RELEASE_DEADLINE = 120
+STRIKER_RELEASE_DEADLINE = 430
+QUIET_TICKS = 8
+
+_state = {}
+
+
+def reset(seed=0):
+    global _state
+    _state = {
+        &quot;decoy_launched&quot;: 0,
+        &quot;striker_launched&quot;: 0,
+        &quot;decoy_ids&quot;: [],
+        &quot;striker_ids&quot;: [],
+        &quot;decoys_released&quot;: False,
+        &quot;decoy_release_tick&quot;: None,
+        &quot;strikers_released&quot;: False,
+        &quot;released_sent&quot;: set(),
+        &quot;quiet&quot;: 0,
+        &quot;decoys_seen_alive&quot;: False,
+    }
+
+
+reset(0)
+
+
+def _slot_waypoint(pos, ang, r):
+    sx, sy = r * math.cos(ang), r * math.sin(ang)
+    dx, dy = sx - pos[0], sy - pos[1]
+    if dx * dx + dy * dy &lt; 4.5 * 4.5:
+        # Already parked: aim slightly outward so we hover instead of diving.
+        return [(r + 6.0) * math.cos(ang), (r + 6.0) * math.sin(ang)]
+    return [sx, sy]
+
+
+def act(obs):
+    action = {&quot;launch&quot;: [], &quot;steer&quot;: {}}
+    try:
+        st = _state
+        tick = int(obs.get(&quot;tick&quot;, 0))
+        budget = float(obs.get(&quot;budget&quot;, 0.0))
+        rules = obs.get(&quot;rules&quot;, {}) or {}
+        cap = int(rules.get(&quot;attacker_launches_per_tick&quot;, 4))
+        s_cost = float(rules.get(&quot;striker_cost&quot;, 2.0))
+        d_cost = float(rules.get(&quot;decoy_cost&quot;, 0.5))
+        drones = obs.get(&quot;drones&quot;, []) or []
+        interceptors = obs.get(&quot;interceptors&quot;, []) or []
+
+        # ---- launches ----
+        launches = []
+        while len(launches) &lt; cap:
+            if st[&quot;decoy_launched&quot;] &lt; N_DECOY:
+                if budget + 1e-9 &lt; d_cost:
+                    break
+                i = st[&quot;decoy_launched&quot;]
+                launches.append({&quot;type&quot;: &quot;decoy&quot;, &quot;bearing&quot;: (360.0 * i / N_DECOY) % 360.0})
+                st[&quot;decoy_launched&quot;] += 1
+                budget -= d_cost
+            elif st[&quot;striker_launched&quot;] &lt; N_STRIKER:
+                if budget + 1e-9 &lt; s_cost:
+                    break
+                i = st[&quot;striker_launched&quot;]
+                launches.append({&quot;type&quot;: &quot;striker&quot;,
+                                 &quot;bearing&quot;: (360.0 * (i + 0.5) / N_STRIKER) % 360.0})
+                st[&quot;striker_launched&quot;] += 1
+                budget -= s_cost
+            else:
+                break
+        action[&quot;launch&quot;] = launches
+
+        # ---- classify own drones, assign stable slots by first sighting ----
+        alive_decoys, alive_strikers = [], []
+        for d in drones:
+            did = d.get(&quot;id&quot;)
+            typ = d.get(&quot;type&quot;)
+            if typ == &quot;decoy&quot;:
+                if did not in st[&quot;decoy_ids&quot;]:
+                    st[&quot;decoy_ids&quot;].append(did)
+                alive_decoys.append(d)
+            elif typ == &quot;striker&quot;:
+                if did not in st[&quot;striker_ids&quot;]:
+                    st[&quot;striker_ids&quot;].append(did)
+                alive_strikers.append(d)
+        if alive_decoys:
+            st[&quot;decoys_seen_alive&quot;] = True
+
+        # ---- decoy release decision ----
+        if not st[&quot;decoys_released&quot;]:
+            all_out = st[&quot;decoy_launched&quot;] &gt;= N_DECOY and len(st[&quot;decoy_ids&quot;]) &gt;= N_DECOY
+            parked = all_out and all(
+                abs(math.hypot(d[&quot;pos&quot;][0], d[&quot;pos&quot;][1]) - DECOY_R) &lt; 9.0 for d in alive_decoys)
+            if (parked and tick &gt; 10) or tick &gt;= DECOY_RELEASE_DEADLINE:
+                st[&quot;decoys_released&quot;] = True
+                st[&quot;decoy_release_tick&quot;] = tick
+
+        # ---- striker release decision ----
+        if st[&quot;decoys_released&quot;] and not st[&quot;strikers_released&quot;]:
+            if len(interceptors) == 0:
+                st[&quot;quiet&quot;] += 1
+            else:
+                st[&quot;quiet&quot;] = 0
+            since = tick - (st[&quot;decoy_release_tick&quot;] or tick)
+            decoys_gone = len(alive_decoys) == 0
+            if (decoys_gone and since &gt; 25 and st[&quot;quiet&quot;] &gt;= QUIET_TICKS) \
+                    or tick &gt;= STRIKER_RELEASE_DEADLINE:
+                st[&quot;strikers_released&quot;] = True
+
+        steer = {}
+        # ---- decoys ----
+        for d in alive_decoys:
+            did = d.get(&quot;id&quot;)
+            if st[&quot;decoys_released&quot;]:
+                if did not in st[&quot;released_sent&quot;]:
+                    steer[did] = None
+                    st[&quot;released_sent&quot;].add(did)
+                continue
+            idx = st[&quot;decoy_ids&quot;].index(did)
+            ang = 2.0 * math.pi * idx / N_DECOY
+            steer[did] = _slot_waypoint(d.get(&quot;pos&quot;, [0.0, 0.0]), ang, DECOY_R)
+
+        # ---- strikers ----
+        for d in alive_strikers:
+            did = d.get(&quot;id&quot;)
+            if st[&quot;strikers_released&quot;]:
+                if did not in st[&quot;released_sent&quot;]:
+                    steer[did] = None
+                    st[&quot;released_sent&quot;].add(did)
+                continue
+            idx = st[&quot;striker_ids&quot;].index(did)
+            ang = 2.0 * math.pi * (idx + 0.5) / N_STRIKER
+            r = STRIKE_R_A if idx % 2 == 0 else STRIKE_R_B
+            steer[did] = _slot_waypoint(d.get(&quot;pos&quot;, [0.0, 0.0]), ang, r)
+
+        action[&quot;steer&quot;] = steer
+    except Exception:
+        return {&quot;launch&quot;: [], &quot;steer&quot;: {}}
+    return action</code></pre></div></main>
+<footer class="ftr"><div class="wrap">
+<span>Code: Apache License 2.0 · Replays, results and research: CC BY 4.0</span><a href="https://github.com/goel12133/swarm-colosseum">GitHub</a><span>built by Pelennor</span>
+<span class="t3">built from night 66 (2026-12-12)</span>
+<button class="theme-btn" type="button" id="theme" aria-label="Toggle light and dark theme" hidden>Theme</button>
+</div></footer>
+<script src="../../site.js" defer></script></body></html>
